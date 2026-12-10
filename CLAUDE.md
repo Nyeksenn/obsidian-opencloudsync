@@ -23,7 +23,7 @@ every change; read "Fork rules" below before editing anything outside `src/openc
 3. **Edits to shared files are marked `[opencloud-fork]`** and kept to the changed lines: wiring (`src/main.ts`,
    `src/settings/SettingTab.ts`), the digest switch (`src/util/hash.ts`), user-visible strings (`src/ui/*`,
    `src/util/logPaths.ts`, `src/util/FileLogger.ts`, `src/types.ts`), and the string fixtures in upstream tests that pin
-   them. Check with `git diff 21f8902 --stat -- src/sync src/data src/network` (21f8902 = upstream 1.0.18): no changes.
+   them. Check with `git diff a0a6243 --stat -- src/sync src/data src/network` (a0a6243 = upstream 1.0.19): no changes.
 4. Prefer **wrapping over editing**: e.g. settings rows are built by upstream's `buildSettingDefinitions()` and then
    transformed by `src/opencloud/settingsGroup.ts`; `OpenCloudFactory` *extends* `WebDAVFactory`.
 5. Upstream tests pin settings rows and `DEFAULT_SETTINGS` keys: keep using the wrapping in `settingsGroup.ts` and
