@@ -11,9 +11,13 @@ OpenCloud's own APIs (spaces, SHA-1 checksums, TUS uploads, version history) ins
 > **Early release.** It works end to end against OpenCloud 9.x and is covered by unit tests and a live test suite, but
 > it has not had wide real-world use yet. Keep a backup of your vault.
 
-## What's new (0.1.0)
+## What's new (0.1.1)
 
-First release of the OpenCloud fork:
+- **Edits saved during a transfer are kept.** Saving a note while it was being uploaded or downloaded could lose the
+  edit; the plugin now re-checks the file before writing and treats a change as a normal conflict. (Sync engine
+  updated to Nextcloud Sync 1.0.19.)
+
+First released in 0.1.0:
 
 - Sign in with server URL, username and an OpenCloud **app token**; everything else is discovered.
 - Choose the **space** to sync into (personal or project), optionally a folder inside it.

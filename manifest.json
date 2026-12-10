@@ -1,7 +1,7 @@
 {
   "id": "opencloud-sync",
   "name": "OpenCloud Sync",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.13.0",
   "description": "Sync your vault in both directions with a personal or project space on an OpenCloud server.",
   "author": "Clemens Albrecht",
